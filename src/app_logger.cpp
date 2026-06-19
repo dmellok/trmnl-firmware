@@ -9,7 +9,7 @@
 extern StoredLogs storedLogs;
 
 /// Logs at or above this severity will be sent to the server
-static LogLevel store_submit_threshold = LogLevel::LOG_ERROR;
+static LogLevel store_submit_threshold = LogLevel::LOG_INFO;
 
 static void handle_store_submit(LogLevel level, const char *clean_message, const char* file, int line, LogMode mode = LOG_STORE_ONLY)
 {
